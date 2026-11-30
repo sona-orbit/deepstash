@@ -1,6 +1,6 @@
 # Stashlight (深藏) — home inventory and fridge expiry tracker for iPhone
 
-Stashlight is an iPhone app for keeping track of the things at home: the fridge, the storage closet, the bookshelf, the collection shelf. Take one photo and the item is stored, with where it is, how many are left and when it expires. It also keeps the stories of things you treasure. No account, and your data stays on your iPhone.
+Stashlight is an iPhone app for keeping track of the things at home: the fridge, the storage closet, the bookshelf, the collection shelf. Take one photo and the item is stored, with where it is, how many are left and when it expires. It also keeps the stories of things you treasure. No account. Your data is on your iPhone and, from version 1.1, syncs to your own iCloud.
 
 [Website](https://sona-orbit.github.io/deepstash/) · [App Store](https://apps.apple.com/app/id6833244834) · [FAQ and support](https://sona-orbit.github.io/deepstash/support/) · [Privacy](https://sona-orbit.github.io/deepstash/privacy/)
 
