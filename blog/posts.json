@@ -1,5 +1,47 @@
 [
  {
+  "slug": "home-inventory-app-iphone-comparison",
+  "date": "2026-11-30",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/deepstash/runs/2026-11-30-home-inventory-app-iphone-comparison",
+  "langs": {
+   "zh-Hant": {
+    "title": "居家物品管理 App 怎麼選？四款 iPhone App 與試算表比較",
+    "desc": "管冰箱效期、記東西放哪、留保險清單，適合的居家物品管理 App 不一樣。比較 Sorter、Under My Roof、Sortly、深藏與試算表的建檔、到期提醒、同步共用和價格，附我自己實測的條碼結果。",
+    "hero_alt": "圓圓的紅橘色安康魚吉祥物在客廳裡，用頭上的小燈照著層架上排好的居家用品"
+   },
+   "zh-Hans": {
+    "title": "居家物品管理 App 怎么选？四款 iPhone App 与电子表格比较",
+    "desc": "管冰箱保质期、记东西放哪、留保险清单，适合的居家物品管理 App 不一样。比较 Sorter、Under My Roof、Sortly、深藏与电子表格的建档、到期提醒、同步共用和价格，附我自己实测的条码结果。",
+    "hero_alt": "圆圆的红橘色安康鱼吉祥物在客厅里，用头上的小灯照着层架上排好的居家用品"
+   },
+   "en": {
+    "title": "Best Home Inventory App for iPhone: 4 Apps Compared",
+    "desc": "Compare Stashlight, Sorter, Under My Roof, Sortly, and spreadsheets for adding items, expiration alerts, sharing, syncing, and price.",
+    "hero_alt": "A round red-orange anglerfish mascot lights up household supplies on a living room shelf with the little light on its head"
+   },
+   "es": {
+    "title": "Apps de inventario del hogar para iPhone: comparativa de 4",
+    "desc": "Compara Stashlight, Sorter, Under My Roof, Sortly y las hojas de cálculo: añadir objetos, avisos de caducidad, compartir, sincronizar y precios.",
+    "hero_alt": "Una mascota redonda, un pez pescador rojo anaranjado, ilumina con la pequeña luz de su cabeza los productos de una estantería del salón"
+   },
+   "de": {
+    "title": "Haushaltsinventar-App fürs iPhone: 4 Apps im Vergleich",
+    "desc": "Vergleiche Stashlight, Sorter, Under My Roof, Sortly und Tabellen: Dinge erfassen, Ablaufdaten, Teilen, Synchronisierung und Preise.",
+    "hero_alt": "Ein rundes, rot-oranges Anglerfisch-Maskottchen beleuchtet mit seinem kleinen Kopflämpchen Haushaltsvorräte auf einem Regal im Wohnzimmer"
+   },
+   "fr": {
+    "title": "Quelle application pour inventorier sa maison sur iPhone ?",
+    "desc": "Comparez Stashlight, Sorter, Under My Roof, Sortly et les tableurs : ajout d’objets, alertes, partage, synchronisation et prix.",
+    "hero_alt": "Une mascotte baudroie ronde, rouge orangé, éclaire des produits du quotidien sur une étagère du salon avec la petite lumière au-dessus de sa tête"
+   },
+   "pt-BR": {
+    "title": "Melhor app de inventário doméstico para iPhone: 4 opções",
+    "desc": "Compare Stashlight, Sorter, Under My Roof, Sortly e planilhas para cadastrar itens, receber alertas de validade, compartilhar, sincronizar e avaliar preços.",
+    "hero_alt": "Um mascote redondo de peixe-pescador vermelho-alaranjado ilumina produtos domésticos em uma prateleira da sala com a pequena luz na cabeça"
+   }
+  }
+ },
+ {
   "slug": "moving-boxes-seasonal-storage-iphone",
   "date": "2026-11-19",
   "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/deepstash/runs/2026-11-19-moving-boxes-seasonal-storage-iphone",
